@@ -7,7 +7,7 @@
 *come in — stay as long as you like.*
 
 <a href="https://my-portfolio-site-cwf.pages.dev/">
-  <img src="https://my-portfolio-site-cwf.pages.dev/images/portfolio-preview.gif" alt="Looping preview of imane's room — click to enter the live 3D portfolio" width="100%">
+  <img src="https://my-portfolio-site-cwf.pages.dev/images/portfolio-preview.gif?v=2" alt="Looping preview of imane's room — click to enter the live 3D portfolio" width="100%">
 </a>
 
 <sub><i>a little loop of the room — click the paper to step inside ↗</i></sub>

@@ -18,7 +18,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/one%20page-no%20framework-ECE2CB?style=flat-square" alt="one page, no framework"> <img src="https://img.shields.io/badge/HTML-Caveat%20%26%20IM%20Fell-E8D3B0?style=flat-square" alt="HTML, Caveat and IM Fell"> <img src="https://img.shields.io/badge/AI-RAG%20%C2%B7%20ML-74805F?style=flat-square" alt="AI, RAG and ML">
+<img src="https://img.shields.io/badge/one%20page-no%20framework-ECE2CB?style=flat-square" alt="AI eng, to be"> <img src="https://img.shields.io/badge/HTML-Caveat%20%26%20IM%20Fell-E8D3B0?style=flat-square" alt="HTML, Caveat and IM Fell"> <img src="https://img.shields.io/badge/AI-RAG%20%C2%B7%20ML-74805F?style=flat-square" alt="AI, RAG and ML">
 
 </div>
 
@@ -78,9 +78,7 @@ plus system infrastructure: `Born2beroot` and Docker-based `Inception`.
 
 ### About this repo
 
-This repository holds the landing page you are reading. The room's source
-(HTML, images and film) is kept private, so the files are not browsable or
-downloadable here. The live site is public:
+ The live site is public:
 
 **✦ [my-portfolio-site-cwf.pages.dev](https://my-portfolio-site-cwf.pages.dev/)**
 
